@@ -2,13 +2,13 @@ const languagePicker = document.querySelector(".language-picker");
 const languageButtons = languagePicker.querySelectorAll("button");
 const languageKey = "merienda-language";
 
-// Spanish is the initial HTML, including when scripting or storage is unavailable.
+// English is the initial HTML, including when scripting or storage is unavailable.
 const localizedFields = [];
 for (const field of ["text", "aria-label", "alt", "src", "href", "content"]) {
-  const attribute = field === "text" ? "data-en" : "data-en-" + field;
+  const attribute = field === "text" ? "data-es" : "data-es-" + field;
   for (const element of document.querySelectorAll("[" + attribute + "]")) {
-    const es = field === "text" ? element.textContent : element.getAttribute(field);
-    localizedFields.push({ element, field, es, en: element.getAttribute(attribute) });
+    const en = field === "text" ? element.textContent : element.getAttribute(field);
+    localizedFields.push({ element, field, en, es: element.getAttribute(attribute) });
   }
 }
 
@@ -42,9 +42,9 @@ function applyLanguage(language) {
   document.querySelectorAll(".playback").forEach(labelPlayback);
 }
 
-let initialLanguage = "es";
+let initialLanguage = "en";
 try {
-  if (localStorage.getItem(languageKey) === "en") initialLanguage = "en";
+  if (localStorage.getItem(languageKey) === "es") initialLanguage = "es";
 } catch { /* Private browsing can disable storage. */ }
 applyLanguage(initialLanguage);
 languagePicker.hidden = false;
