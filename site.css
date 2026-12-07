@@ -21,10 +21,11 @@ a { color: inherit; }
 .language-divider { width: 1px; height: 14px; background: #bdaaaa; }
 .brand { display: flex; align-items: center; gap: clamp(12px, 1.6vw, 28px); }
 .brand img { width: clamp(76px, 7vw, 120px); height: auto; }
-h1, h2 { margin: 0; font-family: Fredoka, ui-rounded, sans-serif; font-weight: 600; }
+h1, h2, .motto-lines { font-family: Fredoka, ui-rounded, sans-serif; }
+h1, h2 { margin: 0; font-weight: 600; }
 h1 { color: var(--wine); font-size: clamp(40px, 4.4vw, 76px); letter-spacing: -.025em; line-height: 1; }
 .motto { margin: -.1em 0 0 clamp(70px, 15vw, 242px); display: flex; align-items: flex-start; gap: 6px; width: fit-content; max-width: 100%; }
-.motto-lines { display: grid; margin: 0; color: #735c60; font-size: clamp(18px, 1.65vw, 28px); line-height: 1.4; }
+.motto-lines { display: grid; margin: 0; color: #735c60; font-size: clamp(18px, 1.65vw, 28px); font-weight: 400; line-height: 1.4; }
 .motto-lines > span { grid-area: 1 / 1; visibility: hidden; opacity: 0; transition: opacity .28s ease-in, visibility 0s .28s; }
 .motto-lines > .current { visibility: visible; opacity: 1; transition: opacity .35s ease-out .28s; }
 .motto-playback { display: grid; place-items: center; flex: none; width: 28px; height: 28px; border: 0; border-radius: 50%; background: transparent; color: #735c60; cursor: pointer; }
