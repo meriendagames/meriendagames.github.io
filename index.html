@@ -11,9 +11,10 @@
   <meta name="theme-color" content="#fcf7f2">
   <title data-es="Merienda Games · Juegos móviles">Merienda Games · Mobile games</title>
   <link rel="icon" href="assets/merienda.webp">
-  <link rel="stylesheet" href="site.css?v=7156108">
+  <link rel="stylesheet" href="site.css?v=analytics-1">
   <script src="language.js?v=en-default" defer></script>
   <script src="galleries.js" defer></script>
+  <script src="analytics.js" defer></script>
 </head>
 <body>
   <header class="masthead">
@@ -121,6 +122,7 @@
           <li><a href="bistrorush/privacy.html#en" data-es-href="bistrorush/privacy.html">Bistro Rush</a></li>
         </ul></div>
       </details>
+      <button type="button" id="cookie-settings" aria-controls="analytics-choice" data-es="Cookies" hidden>Cookies</button>
       <a href="mailto:meriendagames@gmail.com" data-es="Contacto">Contact</a>
     </div>
     <nav class="social" aria-label="Social media" data-es-aria-label="Redes sociales">
@@ -130,5 +132,16 @@
     </nav>
     <small class="copyright"><span>Copyright</span>© 2026 Merienda Games</small>
   </footer>
+  <aside id="analytics-choice" aria-labelledby="analytics-title" hidden>
+    <div>
+      <strong id="analytics-title" data-es="¿Permites las cookies de análisis?">Allow analytics cookies?</strong>
+      <p><span data-es="Usamos Google Analytics para contar visitas y clics por juego y tienda. Puedes cambiar tu elección en Cookies.">We use Google Analytics to count visits and clicks by game and store. Change your choice anytime under Cookies.</span>
+        <a href="https://policies.google.com/technologies/partner-sites?hl=en" data-es-href="https://policies.google.com/technologies/partner-sites?hl=es" data-es="Cómo usa Google los datos">How Google uses data</a></p>
+    </div>
+    <div class="cookie-actions">
+      <button type="button" id="decline-analytics" data-es="Rechazar">Decline</button>
+      <button type="button" id="allow-analytics" data-es="Aceptar">Accept</button>
+    </div>
+  </aside>
 </body>
 </html>
