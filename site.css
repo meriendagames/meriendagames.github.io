@@ -110,9 +110,9 @@ details { position: relative; }
 #analytics-choice > div:first-child { flex: 1 1 380px; }
 #analytics-choice p { margin: 4px 0 0; font-size: 14px; }
 #analytics-choice a { text-underline-offset: 2px; }
-.cookie-actions { display: flex; gap: 10px; flex: 1 1 200px; }
+.cookie-actions { display: flex; flex-wrap: wrap; gap: 10px; flex: 1 1 310px; }
 .cookie-actions button {
-  flex: 1; min-height: 44px; border: 1px solid #c5a7a3; border-radius: 12px;
+  flex: 1 1 86px; min-height: 44px; border: 1px solid #c5a7a3; border-radius: 12px;
   font: inherit; font-weight: 600; font-size: 15px; background: #fcf3ed; color: inherit; cursor: pointer;
 }
 .cookie-actions button:hover, .cookie-actions button[aria-pressed="true"] { background: var(--wine); color: white; }

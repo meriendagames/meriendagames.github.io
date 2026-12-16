@@ -11,10 +11,10 @@
   <meta name="theme-color" content="#fcf7f2">
   <title data-es="Merienda Games · Juegos móviles">Merienda Games · Mobile games</title>
   <link rel="icon" href="assets/merienda.webp">
-  <link rel="stylesheet" href="site.css?v=analytics-1">
+  <link rel="stylesheet" href="site.css?v=analytics-2">
   <script src="language.js?v=en-default" defer></script>
   <script src="galleries.js" defer></script>
-  <script src="analytics.js" defer></script>
+  <script src="analytics.js?v=2" defer></script>
 </head>
 <body>
   <header class="masthead">
@@ -122,7 +122,7 @@
           <li><a href="bistrorush/privacy.html#en" data-es-href="bistrorush/privacy.html">Bistro Rush</a></li>
         </ul></div>
       </details>
-      <button type="button" id="cookie-settings" aria-controls="analytics-choice" data-es="Cookies" hidden>Cookies</button>
+      <button type="button" id="cookie-settings" aria-controls="analytics-choice" aria-expanded="false" data-es="Analítica" hidden>Analytics</button>
       <a href="mailto:meriendagames@gmail.com" data-es="Contacto">Contact</a>
     </div>
     <nav class="social" aria-label="Social media" data-es-aria-label="Redes sociales">
@@ -134,13 +134,14 @@
   </footer>
   <aside id="analytics-choice" aria-labelledby="analytics-title" hidden>
     <div>
-      <strong id="analytics-title" data-es="¿Permites las cookies de análisis?">Allow analytics cookies?</strong>
-      <p><span data-es="Usamos Google Analytics para contar visitas y clics por juego y tienda. Puedes cambiar tu elección en Cookies.">We use Google Analytics to count visits and clicks by game and store. Change your choice anytime under Cookies.</span>
+      <strong id="analytics-title" data-es="Preferencias de analítica">Analytics settings</strong>
+      <p><span data-es="Google Analytics recibe datos de visitas y clics en las tiendas por juego. Por defecto no usa cookies. Puedes desactivar la medición o permitir cookies para distinguir visitas repetidas.">Google Analytics receives page views and store clicks by game. By default it uses no analytics cookies. You can turn measurement off or allow cookies to distinguish repeat visits.</span>
         <a href="https://policies.google.com/technologies/partner-sites?hl=en" data-es-href="https://policies.google.com/technologies/partner-sites?hl=es" data-es="Cómo usa Google los datos">How Google uses data</a></p>
     </div>
     <div class="cookie-actions">
-      <button type="button" id="decline-analytics" data-es="Rechazar">Decline</button>
-      <button type="button" id="allow-analytics" data-es="Aceptar">Accept</button>
+      <button type="button" id="decline-analytics" data-es="Desactivar">Turn off</button>
+      <button type="button" id="no-cookies" data-es="Sin cookies">No cookies</button>
+      <button type="button" id="allow-analytics" data-es="Permitir cookies">Allow cookies</button>
     </div>
   </aside>
 </body>
