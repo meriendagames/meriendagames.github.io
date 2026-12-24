@@ -94,7 +94,8 @@
     if (!enabled || event.defaultPrevented) return;
     const link = event.target.closest('.stores a[href]');
     if (!link) return;
-    const game = link.closest('article')?.querySelector('h2')?.textContent.trim();
+    const game = link.closest('.feature')?.getAttribute('aria-label') ||
+      link.closest('article')?.querySelector('h2')?.textContent.trim();
     const store = { 'play.google.com': 'Google Play', 'apps.apple.com': 'App Store' }[link.hostname];
     if (game && store) {
       gtag('event', 'store_click', { send_to: id, game_name: game, store_name: store });

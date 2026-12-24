@@ -17,7 +17,11 @@ function labelPlayback(button) {
   const paused = button.hasAttribute("data-paused");
   const card = button.closest("article");
   let label;
-  if (card) {
+  if (button.closest(".featured")) {
+    label = english
+      ? (paused ? "Play featured games" : "Pause featured games")
+      : (paused ? "Reanudar juegos destacados" : "Pausar juegos destacados");
+  } else if (card) {
     const game = card.querySelector("h2").textContent;
     label = english
       ? (paused ? "Play" : "Pause") + " " + game + " covers"

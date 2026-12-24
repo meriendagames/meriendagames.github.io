@@ -3,18 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Discover Hexabeat, Balloon Aloft and Bistro Rush. These are just the first of many games to come." data-es-content="Descubre Hexabeat, Balloon Aloft y Bistro Rush. Estos son solo los primeros de muchos juegos por venir.">
+  <meta name="description" content="Discover Gingerbread Getaway, Bistro Rush, Hexabeat and Balloon Aloft. These are just the first of many games to come." data-es-content="Descubre Gingerbread Getaway, Bistro Rush, Hexabeat y Balloon Aloft. Estos son solo los primeros de muchos juegos por venir.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://meriendagames.github.io/">
   <meta property="og:title" content="Merienda Games · Mobile games" data-es-content="Merienda Games · Juegos móviles">
-  <meta property="og:description" content="Discover Hexabeat, Balloon Aloft and Bistro Rush. These are just the first of many games to come." data-es-content="Descubre Hexabeat, Balloon Aloft y Bistro Rush. Estos son solo los primeros de muchos juegos por venir.">
+  <meta property="og:description" content="Discover Gingerbread Getaway, Bistro Rush, Hexabeat and Balloon Aloft. These are just the first of many games to come." data-es-content="Descubre Gingerbread Getaway, Bistro Rush, Hexabeat y Balloon Aloft. Estos son solo los primeros de muchos juegos por venir.">
   <meta name="theme-color" content="#fcf7f2">
   <title data-es="Merienda Games · Juegos móviles">Merienda Games · Mobile games</title>
   <link rel="icon" href="assets/merienda.webp">
-  <link rel="stylesheet" href="site.css?v=analytics-2">
-  <script src="language.js?v=en-default" defer></script>
+  <link rel="stylesheet" href="site.css?v=featured-1">
+  <link rel="stylesheet" href="featured.css">
+  <script src="featured.js" defer></script>
+  <script src="language.js?v=featured-1" defer></script>
   <script src="galleries.js" defer></script>
-  <script src="analytics.js?v=2" defer></script>
+  <script src="analytics.js?v=3" defer></script>
 </head>
 <body>
   <header class="masthead">
@@ -39,9 +41,99 @@
       </p>
       <button class="playback motto-playback" type="button" aria-label="Pause taglines" hidden><span aria-hidden="true"></span></button>
     </div>
+    <section class="featured" aria-label="Featured games" data-es-aria-label="Juegos destacados">
+      <div class="features" aria-live="off">
+        <div class="feature current" data-game="gingerbreadgetaway" role="group" aria-label="Gingerbread Getaway">
+          <img class="art" src="assets/featured/gingerbreadgetaway.webp" alt="" fetchpriority="high">
+          <div class="pitch">
+            <img class="game-logo" src="assets/featured/gingerbreadgetaway-logo.webp" alt="Gingerbread Getaway">
+            <p><span data-es="¡Corre, galletita de jengibre!">Run, little gingerbread cookie!</span> <span data-es="¡Corre por tu vida!">Run for your life!</span></p>
+            <noscript><a href="#gingerbreadgetaway">Gingerbread Getaway ↓</a></noscript>
+          </div>
+        </div>
+        <div class="feature" data-game="bistrorush" role="group" aria-label="Bistro Rush" inert>
+          <img class="art" src="assets/featured/bistrorush.webp" alt="" fetchpriority="low">
+          <div class="pitch">
+            <img class="game-logo" src="assets/featured/bistrorush-logo.webp" alt="Bistro Rush">
+            <p data-es="¡Mesa para dos! ¿Cuántos platos puedes llevar?">Table for two! How many plates can you carry?</p>
+          </div>
+        </div>
+        <div class="feature" data-game="hexabeat" role="group" aria-label="Hexabeat" inert>
+          <img class="art" src="assets/featured/hexabeat.webp" alt="" fetchpriority="low">
+          <div class="pitch">
+            <div class="game-logo hexabeat">Hexabeat</div>
+            <p data-es="Sigue el ritmo. Sobrevive a la próxima oleada.">Feel the beat. Survive the next wave.</p>
+          </div>
+        </div>
+        <div class="feature" data-game="balloonaloft" role="group" aria-label="Balloon Aloft" inert>
+          <img class="art" src="assets/featured/balloonaloft.webp" alt="" fetchpriority="low">
+          <div class="pitch">
+            <img class="game-logo" src="assets/featured/balloonaloft-logo.webp" alt="Balloon Aloft">
+            <p data-es="¿Hasta dónde te llevará el viento?">How far will the wind take you?</p>
+          </div>
+        </div>
+      </div>
+      <div class="feature-nav" hidden>
+        <button class="previous" type="button" aria-label="Previous game" data-es-aria-label="Juego anterior"></button>
+        <button class="next" type="button" aria-label="Next game" data-es-aria-label="Juego siguiente"></button>
+        <div class="feature-dots">
+          <button type="button" aria-label="Gingerbread Getaway" aria-pressed="true"></button>
+          <button type="button" aria-label="Bistro Rush" aria-pressed="false"></button>
+          <button type="button" aria-label="Hexabeat" aria-pressed="false"></button>
+          <button type="button" aria-label="Balloon Aloft" aria-pressed="false"></button>
+          <button type="button" class="playback" aria-label="Pause featured games"><span aria-hidden="true"></span></button>
+        </div>
+      </div>
+    </section>
   </header>
   <main aria-label="Our games" data-es-aria-label="Nuestros juegos">
     <div class="cards">
+      <article class="card" id="gingerbreadgetaway" aria-labelledby="gingerbreadgetaway-name">
+        <div class="gallery" role="group" aria-label="Gingerbread Getaway covers" data-es-aria-label="Portadas de Gingerbread Getaway">
+          <div class="slides">
+            <img src="assets/gingerbreadgetaway-1.webp" width="896" height="504" alt="Police officers chase a gingerbread cookie through the town square" data-es-alt="Los policías persiguen a una galleta de jengibre por la plaza">
+            <img src="assets/gingerbreadgetaway-2.webp" width="1152" height="648" alt="The giant cookie leaps over a vaulting box in the gym" data-es-alt="La galleta gigante salta sobre un cajón en el gimnasio" aria-hidden="true">
+            <img src="assets/gingerbreadgetaway-3.webp" width="1152" height="648" alt="The cookie dodges two officers inside a train car" data-es-alt="La galleta esquiva a dos policías dentro de un vagón de tren" aria-hidden="true">
+          </div>
+          <div class="controls" hidden>
+              <button class="dot" type="button" aria-label="Town square" data-es-aria-label="La plaza" aria-pressed="true"></button>
+              <button class="dot" type="button" aria-label="Gym" data-es-aria-label="Gimnasio" aria-pressed="false"></button>
+              <button class="dot" type="button" aria-label="Train station" data-es-aria-label="Estación de tren" aria-pressed="false"></button>
+              <button type="button" class="playback" aria-label="Pause Gingerbread Getaway covers"><span aria-hidden="true"></span></button>
+          </div>
+        </div>
+        <div class="info">
+          <h2 id="gingerbreadgetaway-name">Gingerbread Getaway</h2>
+          <p data-es="Eres una galletita de jengibre fugitiva. Esquiva a los policías, come dulces y vuélvete gigante. ¡Y que corran todos por su vida!">You're a little gingerbread cookie on the run. Dodge the cops, eat candy, and grow into a giant. Now watch everyone run for their lives!</p>
+          <div class="stores">
+            <a href="https://play.google.com/store/apps/details?id=com.meriendagames.gingerbreadgetaway" aria-label="Gingerbread Getaway on Google Play" data-es-aria-label="Gingerbread Getaway en Google Play"><img src="assets/google-play-en.png" data-es-src="assets/google-play.png" alt="Get it on Google Play" data-es-alt="Disponible en Google Play"></a>
+            <a href="https://apps.apple.com/app/id6848091955" aria-label="Gingerbread Getaway on the App Store" data-es-aria-label="Gingerbread Getaway en App Store"><img src="assets/app-store-en.svg" data-es-src="assets/app-store.svg" alt="Download on the App Store" data-es-alt="Consíguelo en el App Store"></a>
+          </div>
+        </div>
+      </article>
+      <article class="card" aria-labelledby="bistrorush-name">
+        <div class="gallery" role="group" aria-label="Bistro Rush covers" data-es-aria-label="Portadas de Bistro Rush">
+          <div class="slides">
+            <img src="assets/bistrorush-1.webp" width="1184" height="578" alt="The waiter carries plates past Bavarian tables at Brauhaus Zum Hirschen" data-es-alt="El mesero lleva platos entre los manteles bávaros de Brauhaus Zum Hirschen">
+            <img src="assets/bistrorush-2.webp" width="1184" height="578" alt="The waiter leaves the Forno Rosso kitchen with five plates" data-es-alt="El mesero sale de la cocina de Forno Rosso con cinco platos" aria-hidden="true">
+            <img src="assets/bistrorush-3.webp" width="1184" height="578" alt="The waiter serves tables at Salchicha Bar with a stack of plates" data-es-alt="El mesero atiende las mesas de Salchicha Bar con la pila de platos" aria-hidden="true">
+          </div>
+          <div class="controls" hidden>
+              <button class="dot" type="button" aria-label="Brauhaus Zum Hirschen" aria-pressed="true"></button>
+              <button class="dot" type="button" aria-label="Forno Rosso" aria-pressed="false"></button>
+              <button class="dot" type="button" aria-label="Salchicha Bar" aria-pressed="false"></button>
+              <button type="button" class="playback" aria-label="Pause Bistro Rush covers"><span aria-hidden="true"></span></button>
+          </div>
+        </div>
+        <div class="info">
+          <h2 id="bistrorush-name">Bistro Rush</h2>
+          <p data-es="Toma comandas, sirve a tus clientes y supera tu récord en cada turno.">Take orders, serve hungry guests, and beat your best score every shift.</p>
+          <div class="stores">
+            <a href="https://play.google.com/store/apps/details?id=com.meriendagames.bistrorush" aria-label="Bistro Rush on Google Play" data-es-aria-label="Bistro Rush en Google Play"><img src="assets/google-play-en.png" data-es-src="assets/google-play.png" alt="Get it on Google Play" data-es-alt="Disponible en Google Play"></a>
+            <a href="https://apps.apple.com/app/id6834972673" aria-label="Bistro Rush on the App Store" data-es-aria-label="Bistro Rush en App Store"><img src="assets/app-store-en.svg" data-es-src="assets/app-store.svg" alt="Download on the App Store" data-es-alt="Consíguelo en el App Store"></a>
+          </div>
+        </div>
+      </article>
       <article class="card" aria-labelledby="hexabeat-name">
         <div class="gallery" role="group" aria-label="Hexabeat covers" data-es-aria-label="Portadas de Hexabeat">
           <div class="slides">
@@ -88,38 +180,16 @@
           </div>
         </div>
       </article>
-      <article class="card" aria-labelledby="bistrorush-name">
-        <div class="gallery" role="group" aria-label="Bistro Rush covers" data-es-aria-label="Portadas de Bistro Rush">
-          <div class="slides">
-            <img src="assets/bistrorush-1.webp" width="1184" height="578" alt="The waiter carries plates past Bavarian tables at Brauhaus Zum Hirschen" data-es-alt="El mesero lleva platos entre los manteles bávaros de Brauhaus Zum Hirschen">
-            <img src="assets/bistrorush-2.webp" width="1184" height="578" alt="The waiter leaves the Forno Rosso kitchen with five plates" data-es-alt="El mesero sale de la cocina de Forno Rosso con cinco platos" aria-hidden="true">
-            <img src="assets/bistrorush-3.webp" width="1184" height="578" alt="The waiter serves tables at Salchicha Bar with a stack of plates" data-es-alt="El mesero atiende las mesas de Salchicha Bar con la pila de platos" aria-hidden="true">
-          </div>
-          <div class="controls" hidden>
-              <button class="dot" type="button" aria-label="Brauhaus Zum Hirschen" aria-pressed="true"></button>
-              <button class="dot" type="button" aria-label="Forno Rosso" aria-pressed="false"></button>
-              <button class="dot" type="button" aria-label="Salchicha Bar" aria-pressed="false"></button>
-              <button type="button" class="playback" aria-label="Pause Bistro Rush covers"><span aria-hidden="true"></span></button>
-          </div>
-        </div>
-        <div class="info">
-          <h2 id="bistrorush-name">Bistro Rush</h2>
-          <p data-es="Toma comandas, sirve a tus clientes y supera tu récord en cada turno.">Take orders, serve hungry guests, and beat your best score every shift.</p>
-          <div class="stores">
-            <a href="https://play.google.com/store/apps/details?id=com.meriendagames.bistrorush" aria-label="Bistro Rush on Google Play" data-es-aria-label="Bistro Rush en Google Play"><img src="assets/google-play-en.png" data-es-src="assets/google-play.png" alt="Get it on Google Play" data-es-alt="Disponible en Google Play"></a>
-            <a href="https://apps.apple.com/app/id6834972673" aria-label="Bistro Rush on the App Store" data-es-aria-label="Bistro Rush en App Store"><img src="assets/app-store-en.svg" data-es-src="assets/app-store.svg" alt="Download on the App Store" data-es-alt="Consíguelo en el App Store"></a>
-          </div>
-        </div>
-      </article>
     </div>
   </main>
   <footer>
     <div class="footer-links">
       <details><summary data-es="Privacidad">Privacy</summary>
         <div class="popover"><strong data-es="Políticas de privacidad">Privacy policies</strong><ul>
+          <li><a href="gingerbreadgetaway/privacy.html#en" data-es-href="gingerbreadgetaway/privacy.html#es">Gingerbread Getaway</a></li>
+          <li><a href="bistrorush/privacy.html#en" data-es-href="bistrorush/privacy.html">Bistro Rush</a></li>
           <li><a href="hexabeat/privacy.html#en" data-es-href="hexabeat/privacy.html">Hexabeat</a></li>
           <li><a href="balloonaloft/privacy.html#en" data-es-href="balloonaloft/privacy.html">Balloon Aloft</a></li>
-          <li><a href="bistrorush/privacy.html#en" data-es-href="bistrorush/privacy.html">Bistro Rush</a></li>
         </ul></div>
       </details>
       <button type="button" id="cookie-settings" aria-controls="analytics-choice" aria-expanded="false" data-es="Analítica" hidden>Analytics</button>
